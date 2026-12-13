@@ -27,6 +27,7 @@ This project can be used as a starter for Azure Pipelines deploying resources on
 | `101-terraform-job`     | Sample YAML pipeline for a simple Terraform job.             |
 | `201-plan-apply-stages` | Sample YAML pipeline for manually approving plans.           |
 | `301-deploy-agent-vms`  | Sample YAML pipeline for deploying build agent VMs.          |
+| `aws-ec2-instance`      | Terraform configuration for a single AWS EC2 instance.       |
 | `docs`                  | Resources related to documentation.                          |
 | `CODE_OF_CONDUCT.md`    | Microsoft Open Source Code of Conduct.                       |
 | `LICENSE`               | The license for the sample.                                  |
