@@ -1,0 +1,9 @@
+# subscription_id        = "00000000-0000-0000-0000-000000000000"
+location               = "westeurope"
+resource_group_name    = "rg-storage-demo"
+storage_account_prefix = "stdemo"
+replication_type       = "LRS"
+container_names        = ["data", "logs"]
+
+# Restrict access to your own IP (find it with: curl ifconfig.me)
+# allowed_ip_ranges = ["203.0.113.10"]
