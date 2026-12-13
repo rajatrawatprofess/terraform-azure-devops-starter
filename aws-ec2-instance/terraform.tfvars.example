@@ -1,0 +1,10 @@
+aws_region    = "eu-central-1"
+name          = "demo-ec2"
+instance_type = "t3.micro"
+
+# Optional: use an existing subnet instead of the default VPC.
+# subnet_id = "subnet-0123456789abcdef0"
+
+# Optional: enable SSH with an existing key pair from your IP only.
+# key_name          = "my-key"
+# ssh_allowed_cidrs = ["203.0.113.10/32"]
