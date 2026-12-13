@@ -27,7 +27,8 @@ This project can be used as a starter for Azure Pipelines deploying resources on
 | `101-terraform-job`     | Sample YAML pipeline for a simple Terraform job.             |
 | `201-plan-apply-stages` | Sample YAML pipeline for manually approving plans.           |
 | `301-deploy-agent-vms`  | Sample YAML pipeline for deploying build agent VMs.          |
-| `azure-storage-account` | Terraform configuration for a secure Azure Storage account.  |
+| `azure-storage-accounts` | Example: create Azure Storage accounts in bulk with secure defaults. |
+| `modules/azure-storage-accounts` | Reusable module that creates Azure Storage accounts from a map. |
 | `docs`                  | Resources related to documentation.                          |
 | `CODE_OF_CONDUCT.md`    | Microsoft Open Source Code of Conduct.                       |
 | `LICENSE`               | The license for the sample.                                  |

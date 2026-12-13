@@ -19,6 +19,6 @@ provider "azurerm" {
   # Uses the subscription from `az login` unless ARM_SUBSCRIPTION_ID is set.
   subscription_id = var.subscription_id
 
-  # Use Entra ID (Azure AD) auth for the data plane instead of access keys.
+  # Use Entra ID for the data plane (containers), since account keys are off.
   storage_use_azuread = true
 }
