@@ -1,0 +1,26 @@
+# subscription_id     = "00000000-0000-0000-0000-000000000000"
+location            = "westeurope"
+resource_group_name = "rg-storage-demo"
+
+storage_accounts = {
+  # Name generated from the key: "app" + random suffix
+  app = {
+    containers = ["data", "uploads"]
+  }
+
+  # Cheaper tier for logs, kept for 30 days after delete
+  logs = {
+    access_tier                = "Cool"
+    soft_delete_retention_days = 30
+    containers                 = ["logs"]
+  }
+
+  # Exact name, geo-redundant, reachable only from one IP
+  backup = {
+    name              = "stbackupdemo001"
+    replication_type  = "GRS"
+    allowed_ip_ranges = ["203.0.113.10"]
+    containers        = ["backups"]
+    tags              = { tier = "critical" }
+  }
+}
