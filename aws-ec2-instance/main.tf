@@ -5,18 +5,21 @@ data "aws_ssm_parameter" "al2023" {
 
 # Default VPC and its subnets, used when no subnet_id is given.
 data "aws_vpc" "default" {
+  count   = var.subnet_id == null ? 1 : 0
   default = true
 }
 
 data "aws_subnets" "default" {
+  count = var.subnet_id == null ? 1 : 0
+
   filter {
     name   = "vpc-id"
-    values = [data.aws_vpc.default.id]
+    values = [data.aws_vpc.default[0].id]
   }
 }
 
 data "aws_subnet" "selected" {
-  id = coalesce(var.subnet_id, data.aws_subnets.default.ids[0])
+  id = var.subnet_id != null ? var.subnet_id : data.aws_subnets.default[0].ids[0]
 }
 
 resource "aws_security_group" "instance" {
